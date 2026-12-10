@@ -2,7 +2,7 @@
 
 ### A passionate developer
 <div>
-I`m a passionate backend deveopler with a passion for game development and making the tedious things less tedious to deal with
+I`m a passionate backend developer with a passion for game development and making the tedious things less tedious to deal with
 </div>
 
 ## Languages
