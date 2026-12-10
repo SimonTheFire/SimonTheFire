@@ -12,7 +12,6 @@ I`m a passionate backend deveopler with a passion for game development and makin
     <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C# logo" />
     <img src="https://skillicons.dev/icons?i=html" height="40" alt="html logo" />
     <img src= "https://skillicons.dev/icons?i=css" height="40" alt="css logo">
-    </div>
 </div>
 
 ## Game engines
